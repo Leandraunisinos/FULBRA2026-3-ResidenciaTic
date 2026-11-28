@@ -1,0 +1,509 @@
+Ir para o conteúdo principal
+E-mail : suportelms@brisabr.com.br
+LMS BRISA
+Página inicial
+Painel
+Meus cursos
+LP - FULBRA.2Questionário
+
+Questionário
+Iniciado em	quinta-feira, 26 nov. 2026, 20:17
+Estado	Finalizada
+Concluída em	quinta-feira, 26 nov. 2026, 20:47
+Tempo empregado	30 minutos 40 segundos
+Notas	14,00/16,00
+Avaliar	8,75 de um máximo de 10,00(87,5%)
+Questão 1
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+Com relação à estrutura de decisão “if-else”, o que acontece se a condição do “if” for avaliada como falsa e não houver “else”? Identifique entre as alternativas abaixo a que possui a saída correta segundo o enunciado.
+
+Questão 1Escolha uma opção:
+
+a.
+O programa exibe uma mensagem de erro.
+
+
+b.
+Nada acontece, o programa continua executando.
+
+
+c.
+O programa gera um erro.
+
+
+d.
+O programa entra em um loop infinito.
+
+
+e.
+O programa é encerrado abruptamente.
+
+Feedback
+A resposta correta é: Nada acontece, o programa continua executando.
+Questão 2
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+Qual é o tipo de dado em Python usado para representar números com casas decimais?
+
+Questão 2Escolha uma opção:
+
+a.
+tuple
+
+
+b.
+set
+
+
+c.
+float
+
+
+d.
+int
+
+
+e.
+str
+
+Feedback
+A resposta correta é: float
+Questão 3
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+O que é o escopo de uma variável definida dentro de uma função em Python?
+
+Questão 3Escolha uma opção:
+
+a.
+O escopo é universal e pode ser acessado por qualquer programa Python.
+
+
+b.
+O escopo é local e só pode ser acessado dentro da função.
+
+
+c.
+O escopo é externo e só pode ser acessado fora da função.
+
+
+d.
+O escopo é global e pode ser acessado de qualquer lugar do programa.
+
+
+e.
+O escopo é internacional e pode ser acessado por pessoas de diferentes países.
+
+Feedback
+A resposta correta é: O escopo é local e só pode ser acessado dentro da função.
+Questão 4
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+O que é uma função recursiva em Python?
+
+Questão 4Escolha uma opção:
+
+a.
+Uma função que chama a si mesma diretamente ou indiretamente para resolver um problema.
+
+
+b.
+Uma função que não retorna um valor.
+
+
+c.
+Uma função que não pode ser chamada de forma recursiva.
+
+
+d.
+Uma função que gera números aleatórios.
+
+
+e.
+Uma função que só pode ser chamada por outras funções recursivas.
+
+Feedback
+A resposta correta é: Uma função que chama a si mesma diretamente ou indiretamente para resolver um problema.
+Questão 5
+Incorreto
+Atingiu 0,00 de 1,00
+Marcar questão
+Texto da questão
+Qual é a finalidade do operador return em uma função Python?
+
+Questão 5Escolha uma opção:
+
+a.
+O operador return é usado para declarar uma função.
+
+
+b.
+O operador return é usado para sair imediatamente de uma função sem retornar um valor.
+
+
+c.
+O operador return é usado para retornar um valor da função e encerrar sua execução.
+
+
+d.
+O operador return é usado para declarar variáveis locais na função.
+
+
+e.
+O operador return é usado para chamar outras funções dentro da função atual.
+
+Feedback
+A resposta correta é: O operador return é usado para retornar um valor da função e encerrar sua execução.
+Questão 6
+Incorreto
+Atingiu 0,00 de 1,00
+Marcar questão
+Texto da questão
+Qual das seguintes estruturas de controle de repetição em Python permite que você execute um bloco de código enquanto uma condição for verdadeira?
+
+Questão 6Escolha uma opção:
+
+a.
+while
+
+
+b.
+for
+
+
+c.
+try
+
+
+d.
+switch
+
+
+e.
+if
+
+Feedback
+A resposta correta é: while
+Questão 7
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+O que é uma estrutura de controle de repetição "infinita" em Python e qual é a função da instrução break em tal estrutura?
+
+Questão 7Escolha uma opção:
+
+a.
+A instrução break não é suportada em Python.
+
+
+b.
+Uma estrutura de controle de repetição infinita é aquela que sempre executa até que uma condição seja satisfeita, e a instrução break é usada para sair dela.
+
+
+c.
+Uma estrutura de controle de repetição infinita é uma estrutura de decisão e não tem relação com a instrução break.
+
+
+d.
+Uma estrutura de controle de repetição infinita é aquela que sempre executa um número específico de vezes e a instrução break não é necessária.
+
+
+e.
+Uma estrutura de controle de repetição infinita é aquela que nunca termina e a instrução break não pode ser usada com ela.
+
+Feedback
+A resposta correta é: Uma estrutura de controle de repetição infinita é aquela que sempre executa até que uma condição seja satisfeita, e a instrução break é usada para sair dela.
+Questão 8
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+O que é a "mutabilidade" de um tipo de dado em Python?
+
+Questão 8Escolha uma opção:
+
+a.
+A capacidade de alterar o valor de uma variável.
+
+
+b.
+A capacidade de converter valores em diferentes tipos de dados.
+
+
+c.
+A capacidade de criar objetos de uma classe.
+
+
+d.
+A capacidade de armazenar valores literais.
+
+
+e.
+A capacidade de realizar operações matemáticas.
+
+Feedback
+A resposta correta é: A capacidade de alterar o valor de uma variável.
+Questão 9
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+Para que serve um dicionário em Python?
+
+Questão 9Escolha uma opção:
+
+a.
+Armazenar elementos em pares chave-valor, permitindo acesso rápido aos valores por meio das chaves.
+
+
+b.
+Armazenar valores booleanos.
+
+
+c.
+Armazenar uma sequência ordenada de elementos.
+
+
+d.
+Armazenar elementos em ordem alfabética.
+
+
+e.
+Armazenar apenas números inteiros.
+
+Feedback
+A resposta correta é: Armazenar elementos em pares chave-valor, permitindo acesso rápido aos valores por meio das chaves.
+Questão 10
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+Qual é a diferença principal entre uma lista e uma tupla em Python?
+
+Questão 10Escolha uma opção:
+
+a.
+Listas são indexadas a partir de 1, enquanto tuplas são indexadas a partir de 0.
+
+
+b.
+Listas têm tamanho fixo, enquanto tuplas podem crescer dinamicamente.
+
+
+c.
+Listas são imutáveis, enquanto tuplas são mutáveis.
+
+
+d.
+Listas podem conter apenas números inteiros, enquanto tuplas podem conter qualquer tipo de dado.
+
+
+e.
+Listas são ordenadas e mutáveis, enquanto tuplas são ordenadas e imutáveis.
+
+Feedback
+A resposta correta é: Listas são ordenadas e mutáveis, enquanto tuplas são ordenadas e imutáveis.
+Questão 11
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+Qual é a diferença entre uma função com e sem retorno em Python?
+
+Questão 11Escolha uma opção:
+
+a.
+Funções com retorno não podem ser chamadas.
+
+
+b.
+Funções com retorno não podem receber parâmetros.
+
+
+c.
+Funções com retorno não podem ser definidas com o comando def.
+
+
+d.
+Funções com retorno devolvem um valor específico, enquanto funções sem retorno não têm um valor de retorno explícito.
+
+
+e.
+Funções com retorno não podem conter estruturas de controle de fluxo.
+
+Feedback
+A resposta correta é: Funções com retorno devolvem um valor específico, enquanto funções sem retorno não têm um valor de retorno explícito.
+Questão 12
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+Suponha que você precise criar uma hierarquia de classes em Python para modelar veículos. Qual conceito de orientação a objetos você usaria para representar a relação entre uma classe mais genérica, como "Veículo", e classes mais específicas, como "Carro" e "Moto"?
+
+Questão 12Escolha uma opção:
+
+a.
+Abstração
+
+
+b.
+Composição
+
+
+c.
+Encapsulamento
+
+
+d.
+Herança
+
+
+e.
+Polimorfismo
+
+Feedback
+A resposta correta é: Herança
+Questão 13
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+Qual é a diferença entre uma classe e um objeto em Python?
+
+Questão 13Escolha uma opção:
+
+a.
+Uma classe é uma coleção de funções, enquanto um objeto é uma variável.
+
+
+b.
+Uma classe é uma função, enquanto um objeto é um método.
+
+
+c.
+Uma classe é uma instância de um objeto.
+
+
+d.
+Uma classe é um plano ou modelo para criar objetos, enquanto um objeto é uma instância específica dessa classe.
+
+
+e.
+Uma classe é uma representação gráfica de um objeto.
+
+Feedback
+A resposta correta é: Uma classe é um plano ou modelo para criar objetos, enquanto um objeto é uma instância específica dessa classe.
+Questão 14
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+Qual função ou método é usado para escrever dados em um arquivo em Python?
+
+Questão 14Escolha uma opção:
+
+a.
+load()
+
+
+b.
+read()
+
+
+c.
+write()
+
+
+d.
+open()
+
+
+e.
+create()
+
+Feedback
+A resposta correta é: write()
+Questão 15
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+Qual é a diferença entre os modos 'a' e 'w' ao trabalhar com arquivos em Python?
+
+Questão 15Escolha uma opção:
+
+a.
+O modo 'a' é usado para abrir um arquivo em modo de escrita binária, enquanto o modo 'w' é usado para escrita de texto.
+
+
+b.
+O modo 'a' é usado para abrir um arquivo somente leitura, enquanto o modo 'w' é usado para escrita e leitura.
+
+
+c.
+O modo 'a' é usado para abrir um arquivo em modo de escrita, enquanto o modo 'w' é usado para abrir um arquivo apenas leitura.
+
+
+d.
+O modo 'a' é usado para leitura, enquanto o modo 'w' é usado para escrita.
+
+
+e.
+O modo 'a' é usado para abrir um arquivo e anexar conteúdo , enquanto o modo 'w' cria um novo arquivo, excluindo qualquer conteúdo existente, caso ele já exista.
+
+Feedback
+A resposta correta é: O modo 'a' é usado para abrir um arquivo e anexar conteúdo , enquanto o modo 'w' cria um novo arquivo, excluindo qualquer conteúdo existente, caso ele já exista.
+Questão 16
+Correto
+Atingiu 1,00 de 1,00
+Marcar questão
+Texto da questão
+Qual é o tipo de dado em Python que pode conter uma coleção ordenada de elementos, onde cada elemento pode ser de um tipo diferente?
+
+Questão 16Escolha uma opção:
+
+a.
+bool
+
+
+b.
+float
+
+
+c.
+dict
+
+
+d.
+list
+
+
+e.
+str
+
+Feedback
+A resposta correta é: list
+Terminar revisão
+Academi
+A BRISA é uma organização sólida, com mais de 30 anos de uma existência dedicada a apoiar empresas e governos a alcançarem seus objetivos, por meio do uso da tecnologia da informação e das telecomunicações.
+
+Informações
+Site
+Sobre Nós
+Blog
+Contato
+Contate-nos
+ E-mail : suportelms@brisabr.com.br
+
+Siga-nos
+Copyright BRISA 2021©. Todos direitos reservados.
